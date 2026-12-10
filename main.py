@@ -5,8 +5,8 @@ import sys
 
 LINE = (
     "The night he moved out she paid a locksmith triple, slept nine hours for "
-    "the first time in years, and at dawn, out of pure habit, hid the new key "
-    "under the mat where he'd always find it."
+    "the first time in years, and at dawn, out of pure habit, left the new key "
+    "under the mat for him."
 )
 
 
